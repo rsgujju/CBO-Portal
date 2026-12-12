@@ -30,4 +30,4 @@ Slab prices include GST and depend on the community's total units of a product i
 `supabase/migrations` holds the schema, access rules and workflow functions, in order. `supabase/seed` holds the pilot community.
 
 ### Build and publish
-`.github/workflows/build.yml` builds the web portal and Android app on every push and publishes `main` to Cloudflare Pages. Repository secrets: `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `CBO_KEYSTORE_BASE64`, `CBO_KEYSTORE_PASSWORD`. Repository variable: `APP_WEB_URL` (the published link, used in invite emails). The Android files are published at `/app/cbo-portal.apk` (most phones) and `/app/cbo-portal-older-phones.apk`.
+`.github/workflows/build.yml` builds the web portal and Android app on every push and publishes `main` to Cloudflare Pages. Repository secrets: `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `CBO_KEYSTORE_BASE64`, `CBO_KEYSTORE_PASSWORD`. Optional repository variable `APP_WEB_URL` overrides the portal link used in invite emails (default https://cbo-portal.pages.dev). The Android files are published at `/app/cbo-portal.apk` (most phones) and `/app/cbo-portal-older-phones.apk`.
