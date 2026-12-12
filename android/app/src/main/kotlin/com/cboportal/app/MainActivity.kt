@@ -1,4 +1,4 @@
-package `in`.cboportal.cbo_portal
+package com.cboportal.app
 
 import io.flutter.embedding.android.FlutterActivity
 
